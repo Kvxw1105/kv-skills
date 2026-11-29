@@ -1,0 +1,11 @@
+version: 1.0.0
+metadata:
+  ip-prefix: kv
+  author: 心吾
+  display-name: 开源拿来主义工程 (Reuse-First)
+  category: engineering-posture
+  scope: global
+  composes_with:
+  - ecosystem-scan
+  - kv-anti-cloning-engineering
+  - tool-builder

@@ -1,0 +1,13 @@
+interface:
+  display_name: kv reuse first
+  short_description: 有实质开发、已有项目选型、开源源码复用、组件拼装、第三方权利判断或独立实现时使用。主动比较依赖、摘码、fork、外部 API
+    和自建，读实现并跑场景。小修补、已有足够依赖、普通翻译或无关问题直接执行。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

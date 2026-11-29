@@ -1,0 +1,12 @@
+interface:
+  display_name: kv sanity auditor
+  short_description: 用于已有网页、App、工具、Dashboard、游戏的产品体验验收，或设计复杂功能前查真实用户路径。测试正常路径、手机触控、失败反馈、离线、刷新恢复、旧数据，以及可访问性和交付完整性。简单改字、事实复核、纯文稿不加载整套产品审查。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

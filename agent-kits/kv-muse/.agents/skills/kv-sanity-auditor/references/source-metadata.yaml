@@ -1,0 +1,41 @@
+triggers:
+- 审查
+- 验收
+- 体验审计
+- 挑刺
+- 找缺失
+- 缺了什么
+- 产品审查
+- 体验官
+- 苛刻用户
+- audit
+- UX audit
+- product review
+- 体验完整性
+- 功能缺失
+- 应该有什么
+- 还缺什么
+- review this app
+- audit this product
+- 管代
+- 产品常识
+- 验收官
+- 帮我看看这个产品
+- 这个做完了帮我验
+- sanity check
+- 产品验收报告
+category: quality
+version: 2.0.0
+metadata:
+  ip-prefix: kv
+  author: 心吾
+  design-rationale: 'v2 融合了 GPT 方案的"产品类型→默认预期推断"引擎、六重视角融合、问题→开发任务转化、记忆进化系统。
+
+    保留了 v1 的 10 维度具体检查点、领域专项、开源方案速查表和行为准则——保证可操作性不丢失。
+
+    kv- 前缀标识心吾出品的精品技能。
+
+    '
+  token-budget:
+    skill-md: ~6000
+    full-load: ~8000

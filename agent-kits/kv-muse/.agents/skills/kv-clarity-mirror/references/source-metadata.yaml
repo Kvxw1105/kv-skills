@@ -1,0 +1,26 @@
+version: 5.0.0
+metadata:
+  author: 心吾
+  category: meta-cognition
+  layer: runtime-quality
+  compatibility:
+  - claude-code
+  - proma
+  - stepfun
+  - cursor
+  - windsurf
+  - opencode
+  - any-agent
+  lineage:
+  - blind-spot-mirror
+  - blind-spot-mirror-v2
+  replaces:
+  - blind-spot-mirror
+  - agentmind-metacognition
+  ip-prefix: kv
+  display-name: KV Clarity Mirror
+  chinese-name: 澄镜
+  design-philosophy: 觉察 > 约束。运行时优先：少讲框架，多减少错误。
+  token-budget:
+    skill-md: ~1200
+    full-load: ~15000

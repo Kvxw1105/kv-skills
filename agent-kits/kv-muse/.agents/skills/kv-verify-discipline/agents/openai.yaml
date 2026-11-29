@@ -1,0 +1,12 @@
+interface:
+  display_name: kv verify discipline
+  short_description: 关键数值复算、独立复核事实/回执、跨系统转交关键结论，或检验可复现程序结果时使用。对来源、口径、实现和失败边界做针对性验证。产品体验由产品审计主审，普通心算或逐字改写通常直接交付。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

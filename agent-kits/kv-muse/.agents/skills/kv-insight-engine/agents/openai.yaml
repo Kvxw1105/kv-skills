@@ -1,0 +1,12 @@
+interface:
+  display_name: kv insight engine
+  short_description: 用户要求更锋利的独立判断、重新定义问题、揭开机制，或多个可行路径须据证据押注时使用。适用于深度分析、厂商比较、战略、研究、产品决策和有成本的取舍。单步封闭任务直接答，错误核查交给澄镜或验证纪律。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,12 @@
+interface:
+  display_name: kv clarity mirror
+  short_description: 交付前为有实质风险或多步骤的任务查盲区、事实混淆、样本偏差、未经证实的行动和结果。单步低风险任务直接答。复算或要求独立证据由验证纪律主审，实际操作产品找异常由产品体验审计主审。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

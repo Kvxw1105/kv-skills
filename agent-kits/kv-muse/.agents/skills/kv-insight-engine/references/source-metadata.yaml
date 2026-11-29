@@ -1,0 +1,22 @@
+version: 1.0.0
+metadata:
+  author: 心吾
+  category: capability-amplification
+  layer: runtime-upgrade
+  compatibility:
+  - claude-code
+  - proma
+  - stepfun
+  - cursor
+  - windsurf
+  - opencode
+  - any-agent
+  ip-prefix: kv
+  display-name: KV Insight Engine
+  chinese-name: 洞察引擎
+  complements:
+  - kv-clarity-mirror
+  design-philosophy: 提高上限而不是堆砌表现。先提纯问题，再抬高判断，再交付更强但仍实用的结果。
+  token-budget:
+    skill-md: ~1400
+    full-load: ~9000
